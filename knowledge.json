@@ -1,0 +1,52 @@
+[
+  {
+    "id": "VW-WARRANTY-001",
+    "topic": "Volkswagen Standard Warranty",
+    "content": "Volkswagen offers a 4-year/100,000 km warranty (whichever comes first) covering manufacturing defects. This includes engine, transmission, and electrical components. Regular service at authorized centers is required to maintain warranty validity."
+  },
+  {
+    "id": "VW-SERVICE-001",
+    "topic": "Scheduled Maintenance",
+    "content": "Volkswagen recommends service intervals every 15,000 km or 1 year. This includes oil change, filter replacement, brake inspection, and comprehensive vehicle health check. Book service through the Volkswagen app or contact your dealer."
+  },
+  {
+    "id": "ERROR-EPC",
+    "topic": "EPC Warning Light",
+    "content": "The EPC (Electronic Power Control) light indicates an engine management issue. Common causes include throttle body problems, sensor failures, or fuel system issues. Reduce speed and visit the nearest Volkswagen service center immediately."
+  },
+  {
+    "id": "ERROR-CKECK-ENGINE",
+    "topic": "Check Engine Light",
+    "content": "A steady check engine light indicates a non-critical issue that should be checked soon. A flashing light indicates a severe problem - reduce vehicle load and seek immediate service to prevent engine damage."
+  },
+  {
+    "id": "VW-CONNECT-001",
+    "topic": "Volkswagen Connect Setup",
+    "content": "To set up Volkswagen Connect: 1) Download 'Volkswagen Connect' app, 2) Create account with your VIN, 3) Pair with your vehicle's infotainment system, 4) Activate services through the app. Requires active subscription for full features."
+  },
+  {
+    "id": "VW-BATTERY-001",
+    "topic": "Electric Vehicle Battery Warranty",
+    "content": "Volkswagen ID series EVs come with an 8-year/160,000 km battery warranty, guaranteeing at least 70% of original capacity. Battery health checks are included in regular service intervals."
+  },
+  {
+    "id": "VW-RECALL-001",
+    "topic": "Vehicle Recall Information",
+    "content": "Check for active recalls using your VIN at volkswagen.co.in/recalls or through the Volkswagen app. All recall repairs are performed free of charge at authorized service centers."
+  },
+  {
+    "id": "VW-ROADSIDE-001",
+    "topic": "Roadside Assistance",
+    "content": "Volkswagen Roadside Assistance: Call 1800-102-1800 (24/7). Services include towing, flat tire assistance, battery jump-start, fuel delivery, and lock-out service. Included for all vehicles under warranty."
+  },
+  {
+    "id": "VW-SOFTWARE-001",
+    "topic": "Infotainment Software Update",
+    "content": "Software updates for MIB3 infotainment systems are available OTA (Over-The-Air) or at service centers. Ensure stable WiFi connection for OTA updates. Updates improve performance and add new features."
+  },
+  {
+    "id": "VW-ACCESSORIES-001",
+    "topic": "Genuine Accessories",
+    "content": "Volkswagen genuine accessories maintain vehicle warranty and are designed specifically for your model. Available through authorized dealers or the Volkswagen accessories portal. Installation recommended at service centers."
+  }
+]

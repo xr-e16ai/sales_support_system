@@ -1,0 +1,292 @@
+{
+  "customers": [
+    {
+      "email": "rakesh@example.com",
+      "password": "1234",
+      "name": "Rakesh Kumar",
+      "phone": "+91 9876543210",
+      "preferred_contact": "WhatsApp",
+      "customer_since": "2024-06-15",
+      "notes": [
+        {
+          "timestamp": "2025-01-10T10:30:00",
+          "author": "Volkswagen Support",
+          "content": "Customer reported EPC warning light issue. Vehicle scheduled for diagnostic check."
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Taigun 1.0 TSI",
+          "variant": "GT Plus",
+          "vin": "WVWZZZ1HZSP123456",
+          "registration": "DL-01-AB-1234",
+          "purchase_date": "2024-06-15",
+          "warranty_end": "2028-06-15",
+          "last_service": "2024-12-10",
+          "next_service_due": "2025-06-15",
+          "service_center": "Volkswagen West Delhi"
+        }
+      ],
+      "tickets": [
+        "1762504186",
+        "1762504329"
+      ],
+      "previous_issues": [
+        "EPC warning light appeared during highway driving",
+        "Infotainment system software update request"
+      ]
+    },
+    {
+      "email": "priya@example.com",
+      "password": "1234",
+      "name": "Priya Sharma",
+      "phone": "+91 9876543211",
+      "preferred_contact": "Email",
+      "customer_since": "2023-11-20",
+      "notes": [
+        {
+          "timestamp": "2025-01-05T14:20:00",
+          "author": "Volkswagen Support",
+          "content": "Customer satisfied with last service. Interested in Volkswagen Connect features."
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Virtus 1.5 TSI",
+          "variant": "GT",
+          "vin": "WVWZZZ1HZSP789012",
+          "registration": "MH-02-CD-5678",
+          "purchase_date": "2023-11-20",
+          "warranty_end": "2027-11-20",
+          "last_service": "2024-11-15",
+          "next_service_due": "2025-05-20",
+          "service_center": "Volkswagen Pune"
+        },
+        {
+          "model": "Volkswagen ID.4 Pro",
+          "variant": "Electric",
+          "vin": "WVWZZZ1HZSP345678",
+          "registration": "KA-03-EF-9012",
+          "purchase_date": "2024-09-10",
+          "warranty_end": "2032-09-10",
+          "last_service": "2025-01-08",
+          "next_service_due": "2025-07-10",
+          "service_center": "Volkswagen Bangalore"
+        }
+      ],
+      "tickets": [
+        "1762501001",
+        "1762501002"
+      ],
+      "previous_issues": [
+        "EV charging cable compatibility question",
+        "Scheduled maintenance reminder setup"
+      ]
+    },
+    {
+      "email": "demo@example.com",
+      "password": "demo123",
+      "name": "Demo Customer",
+      "phone": "+91 9876543212",
+      "preferred_contact": "Phone",
+      "customer_since": "2024-10-01",
+      "notes": [
+        {
+          "timestamp": "2025-01-07T09:15:00",
+          "author": "System",
+          "content": "Demo account for Volkswagen support system testing"
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Polo GT TSI",
+          "variant": "Sport",
+          "vin": "WVWZZZ1HZSP246810",
+          "registration": "TN-04-GH-3456",
+          "purchase_date": "2024-10-01",
+          "warranty_end": "2028-10-01",
+          "last_service": "2025-01-05",
+          "next_service_due": "2025-07-01",
+          "service_center": "Volkswagen Chennai"
+        }
+      ],
+      "tickets": [
+        "1762501003"
+      ],
+      "previous_issues": [
+        "Test drive experience feedback"
+      ]
+    },
+    {
+      "email": "dharaneesh@example.com",
+      "password": "dhar12345",
+      "name": "Dharaneesh",
+      "is_new_customer": false,
+      "phone": "+91 9876543213",
+      "preferred_contact": "Email",
+      "customer_since": "2025-01-07",
+      "notes": [
+        {
+          "timestamp": "2025-01-07T16:36:55.036196",
+          "author": "System",
+          "content": "New Volkswagen customer account automatically created"
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Taigun 1.5 TSI",
+          "variant": "Topline",
+          "vin": "WVWZZZ1HZSP135790",
+          "registration": "DL-05-IJ-6789",
+          "purchase_date": "2025-01-07",
+          "warranty_end": "2029-01-07",
+          "last_service": "2025-01-07",
+          "next_service_due": "2025-07-07",
+          "service_center": "Volkswagen South Delhi"
+        }
+      ],
+      "tickets": [
+        "1762513725",
+        "1762514033"
+      ],
+      "previous_issues": [
+        "New vehicle setup assistance",
+        "Volkswagen Connect activation"
+      ]
+    },
+    {
+      "email": "kumar@example@gmail.com",
+      "password": "kumar123",
+      "name": "Kumar",
+      "phone": "",
+      "preferred_contact": "Email",
+      "customer_since": "2025-11-09",
+      "notes": [
+        {
+          "timestamp": "2025-11-09T14:25:05.781051",
+          "author": "Volkswagen System",
+          "content": "New Volkswagen customer account automatically created"
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Taigun 1.0 TSI",
+          "variant": "Comfortline",
+          "vin": "WVWZZZ1HZSP142505",
+          "registration": "NEW-VEHICLE",
+          "purchase_date": "2025-11-09",
+          "warranty_end": "2029-11-08",
+          "last_service": "2025-11-09",
+          "next_service_due": "2026-05-08",
+          "service_center": "Volkswagen Authorized Center"
+        }
+      ],
+      "tickets": [
+        "1762678610"
+      ],
+      "previous_issues": [
+        "New vehicle setup and support",
+        "Technical Issue - 2025-11-09"
+      ]
+    },
+    {
+      "email": "xr@e16ai.com",
+      "password": "xr123",
+      "name": "Xr",
+      "phone": "",
+      "preferred_contact": "Email",
+      "customer_since": "2025-11-09",
+      "notes": [
+        {
+          "timestamp": "2025-11-09T14:44:38.957846",
+          "author": "Volkswagen System",
+          "content": "New Volkswagen customer account automatically created"
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Taigun 1.0 TSI",
+          "variant": "Comfortline",
+          "vin": "WVWZZZ1HZSP144438",
+          "registration": "NEW-VEHICLE",
+          "purchase_date": "2025-11-09",
+          "warranty_end": "2029-11-08",
+          "last_service": "2025-11-09",
+          "next_service_due": "2026-05-08",
+          "service_center": "Volkswagen Authorized Center"
+        }
+      ],
+      "tickets": [
+        "1762679707"
+      ],
+      "previous_issues": [
+        "New vehicle setup and support",
+        "Emergency-Safety - 2025-11-09"
+      ]
+    },
+    {
+      "email": "ravi@example.com",
+      "password": "ravi123",
+      "name": "Ravi",
+      "phone": "",
+      "preferred_contact": "Email",
+      "customer_since": "2025-11-09",
+      "notes": [
+        {
+          "timestamp": "2025-11-09T15:44:21.801445",
+          "author": "Volkswagen System",
+          "content": "New Volkswagen customer account automatically created"
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Taigun 1.0 TSI",
+          "variant": "Comfortline",
+          "vin": "WVWZZZ1HZSP154421",
+          "registration": "NEW-VEHICLE",
+          "purchase_date": "2025-11-09",
+          "warranty_end": "2029-11-08",
+          "last_service": "2025-11-09",
+          "next_service_due": "2026-05-08",
+          "service_center": "Volkswagen Authorized Center"
+        }
+      ],
+      "tickets": [],
+      "previous_issues": [
+        "New vehicle setup and support"
+      ]
+    },
+    {
+      "email": "rava@example.com",
+      "password": "rava123",
+      "name": "Rava",
+      "phone": "",
+      "preferred_contact": "Email",
+      "customer_since": "2025-11-09",
+      "notes": [
+        {
+          "timestamp": "2025-11-09T16:24:43.155579",
+          "author": "Volkswagen System",
+          "content": "New Volkswagen customer account automatically created"
+        }
+      ],
+      "vehicles": [
+        {
+          "model": "Volkswagen Taigun 1.0 TSI",
+          "variant": "Comfortline",
+          "vin": "WVWZZZ1HZSP162443",
+          "registration": "NEW-VEHICLE",
+          "purchase_date": "2025-11-09",
+          "warranty_end": "2029-11-08",
+          "last_service": "2025-11-09",
+          "next_service_due": "2026-05-08",
+          "service_center": "Volkswagen Authorized Center"
+        }
+      ],
+      "tickets": [],
+      "previous_issues": [
+        "New vehicle setup and support"
+      ]
+    }
+  ]
+}
